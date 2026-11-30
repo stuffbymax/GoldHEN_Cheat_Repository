@@ -618,8 +618,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Cities: Skylines** - `CUSA06548` - version `13.00` - `MC4`
 - **Cities: Skylines** - `CUSA06548` - version `13.00` - `SHN`
 - **Clid The Snail** - `CUSA25087` - version `01.04` - `JSON`
-- **Clid the Snail** - `CUSA25087` - version `01.04` - `MC4`
 - **Clid The Snail** - `CUSA25087` - version `01.04` - `MC4`
+- **Clid the Snail** - `CUSA25087` - version `01.04` - `MC4`
 - **Clid The Snail** - `CUSA25087` - version `01.04` - `SHN`
 - **Clunky Hero** - `CUSA41026` - version `01.01` - `MC4`
 - **Cobra Kai: The Karate Kid Saga Continues** - `CUSA18956` - version `01.02` - `JSON`
@@ -724,8 +724,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Crysis® Remastered** - `CUSA18659` - version `01.03` - `JSON`
 - **Crysis® Remastered** - `CUSA18671` - version `01.03` - `JSON`
 - **CRYSTAR** - `CUSA15257` - version `01.00` - `JSON`
-- **CRYSTAR** - `CUSA15257` - version `01.00` - `MC4`
 - **Crystar** - `CUSA15257` - version `01.00` - `MC4`
+- **CRYSTAR** - `CUSA15257` - version `01.00` - `MC4`
 - **CRYSTAR** - `CUSA15257` - version `01.00` - `SHN`
 - **CT Special Forces** - `SLES00608` - version `01.00` - `JSON`
 - **CT Special Forces** - `SLES00608` - version `01.00` - `SHN`
@@ -1552,8 +1552,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DAYS GONE** - `CUSA08966` - version `01.81` - `SHN`
 - **DAYS GONE** - `CUSA09175` - version `01.00` - `JSON`
 - **DAYS GONE** - `CUSA09175` - version `01.51` - `JSON`
-- **DAYS GONE** - `CUSA09175` - version `01.51` - `MC4`
 - **Days Gone** - `CUSA09175` - version `01.51` - `MC4`
+- **DAYS GONE** - `CUSA09175` - version `01.51` - `MC4`
 - **DAYS GONE** - `CUSA09175` - version `01.51` - `SHN`
 - **DAYS GONE** - `CUSA09175` - version `01.61` - `JSON`
 - **DAYS GONE** - `CUSA09175` - version `01.80` - `JSON`
@@ -1652,8 +1652,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DEATH STRANDING** - `CUSA11260` - version `01.13` - `SHN`
 - **DEATH STRANDING** - `CUSA12605` - version `01.01` - `MC4`
 - **DEATH STRANDING** - `CUSA12605` - version `01.01` - `SHN`
-- **Death Stranding** - `CUSA12605` - version `01.02` - `MC4`
 - **DEATH STRANDING** - `CUSA12605` - version `01.02` - `MC4`
+- **Death Stranding** - `CUSA12605` - version `01.02` - `MC4`
 - **DEATH STRANDING** - `CUSA12605` - version `01.02` - `SHN`
 - **DEATH STRANDING** - `CUSA12605` - version `01.12` - `JSON`
 - **DEATH STRANDING** - `CUSA12605` - version `01.12` - `MC4`
@@ -1823,8 +1823,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DOOM Eternal** - `CUSA13275` - version `01.02` - `JSON`
 - **DOOM Eternal** - `CUSA13275` - version `01.02` - `SHN`
 - **DOOM Eternal** - `CUSA13275` - version `01.08` - `JSON`
-- **Doom Eternal** - `CUSA13275` - version `01.08` - `MC4`
 - **DOOM Eternal** - `CUSA13275` - version `01.08` - `MC4`
+- **Doom Eternal** - `CUSA13275` - version `01.08` - `MC4`
 - **DOOM Eternal** - `CUSA13275` - version `01.08` - `SHN`
 - **DOOM Eternal** - `CUSA13275` - version `01.23` - `JSON`
 - **DOOM Eternal** - `CUSA13275` - version `01.23` - `SHN`
@@ -1836,8 +1836,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DOOM Eternal** - `CUSA13338` - version `01.02` - `SHN`
 - **DOOM Eternal** - `CUSA13338` - version `01.23` - `JSON`
 - **DOOM Eternal** - `CUSA13338` - version `01.25` - `JSON`
-- **DOOM Eternal** - `CUSA13338` - version `01.25` - `MC4`
 - **Doom Eternal** - `CUSA13338` - version `01.25` - `MC4`
+- **DOOM Eternal** - `CUSA13338` - version `01.25` - `MC4`
 - **DOOM Eternal** - `CUSA13338` - version `01.25` - `SHN`
 - **DORAEMON STORY OF SEASONS** - `CUSA18501` - version `01.10` - `JSON`
 - **Double Dragon 4** - `CUSA07236` - version `01.00` - `MC4`
@@ -1853,8 +1853,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.00` - `MC4`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.00` - `SHN`
 - **Dragon Ball Xenoverse 2** - `CUSA05088` - version `01.15` - `JSON`
-- **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.15` - `MC4`
 - **Dragon Ball Xenoverse 2** - `CUSA05088` - version `01.15` - `MC4`
+- **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.15` - `MC4`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.15` - `SHN`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.29` - `JSON`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.37` - `MC4`
@@ -1870,8 +1870,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Dragon Ball Z: Kakarot** - `CUSA14835` - version `01.10` - `SHN`
 - **DRAGON BALL Z: KAKAROT** - `CUSA14835` - version `01.81` - `JSON`
 - **Dragon Ball Z: Kakarot** - `CUSA14835` - version `01.91` - `JSON`
-- **Dragon Ball Z: Kakarot** - `CUSA14835` - version `01.91` - `MC4`
 - **DRAGON BALL Z: KAKAROT** - `CUSA14835` - version `01.91` - `MC4`
+- **Dragon Ball Z: Kakarot** - `CUSA14835` - version `01.91` - `MC4`
 - **Dragon Ball Z: Kakarot** - `CUSA14835` - version `01.91` - `SHN`
 - **Dragon Ball: Xenoverse 2** - `CUSA05350` - version `01.34` - `MC4`
 - **Dragon Ball: Xenoverse 2** - `CUSA05350` - version `01.34` - `SHN`
@@ -2006,9 +2006,21 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Eiyuden Chronicle: Hundred Heroes** - `CUSA29566` - version `01.04` - `JSON`
 - **Elden Ring** - `CUSA18723` - version `01.12` - `JSON`
 - **Elden Ring** - `CUSA18723` - version `01.12` - `MC4`
+- **Elden Ring** - `CUSA18723` - version `01.12` - `SHN`
 - **Elden Ring** - `CUSA18723` - version `01.13` - `JSON`
 - **Elden Ring** - `CUSA18723` - version `01.13` - `MC4`
+- **Elden Ring** - `CUSA18723` - version `01.13` - `SHN`
 - **Elden Ring** - `CUSA18723` - version `01.15` - `MC4`
+- **Elden Ring** - `CUSA18723` - version `01.15` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.17` - `SHN` - `2`
+- **Elden Ring** - `CUSA18723` - version `01.17` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.18` - `SHN` - `2`
+- **Elden Ring** - `CUSA18723` - version `01.18` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.19` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.21` - `MC4`
+- **Elden Ring** - `CUSA18723` - version `01.21` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.22` - `SHN`
+- **Elden Ring** - `CUSA18723` - version `01.26` - `JSON`
 - **Elden Ring** - `CUSA28863` - version `01.00` - `JSON`
 - **Elden Ring** - `CUSA28863` - version `01.05` - `JSON`
 - **Elden Ring** - `CUSA28863` - version `01.08` - `JSON`
@@ -2027,24 +2039,10 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18581` - version `01.21` - `SHN`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18581` - version `01.22` - `JSON`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18581` - version `01.22` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.12` - `MC4`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.12` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.13` - `MC4`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.13` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.15` - `MC4`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.15` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.17` - `SHN` - `2`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.17` - `JSON`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.17` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.18` - `SHN` - `2`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.18` - `JSON`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.18` - `SHN`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.19` - `SHN`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.21` - `JSON`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.21` - `MC4`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.21` - `SHN`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.22` - `JSON`
-- **Elden Ring - Shadow of the Erdtree** - `CUSA18723` - version `01.22` - `SHN`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA28527` - version `01.17` - `JSON`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA28527` - version `01.17` - `SHN`
 - **Elden Ring - Shadow of the Erdtree** - `CUSA28527` - version `01.18` - `JSON`
@@ -2121,8 +2119,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **ENDER LILIES : Quietus of the Knights** - `CUSA26114` - version `01.04` - `MC4`
 - **ENDER LILIES : Quietus of the Knights** - `CUSA26114` - version `01.04` - `SHN`
 - **Enter The Gungeon** - `CUSA01608` - version `01.00` - `JSON`
-- **Enter the Gungeon** - `CUSA01608` - version `01.00` - `MC4`
 - **Enter The Gungeon** - `CUSA01608` - version `01.00` - `MC4`
+- **Enter the Gungeon** - `CUSA01608` - version `01.00` - `MC4`
 - **Enter the Gungeon** - `CUSA01608` - version `01.00` - `SHN`
 - **Enter The Gungeon** - `CUSA01608` - version `01.04` - `JSON`
 - **Enter the Gungeon** - `CUSA01608` - version `01.16` - `JSON`
@@ -2166,8 +2164,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **F.I.S.T.** - `CUSA28373` - version `01.20` - `MC4`
 - **F.I.S.T.** - `CUSA28373` - version `01.20` - `SHN`
 - **Fade to Silence** - `CUSA11485` - version `01.05` - `JSON`
-- **Fade To Silence** - `CUSA11485` - version `01.05` - `MC4`
 - **Fade to Silence** - `CUSA11485` - version `01.05` - `MC4`
+- **Fade To Silence** - `CUSA11485` - version `01.05` - `MC4`
 - **Fade to Silence** - `CUSA11485` - version `01.05` - `SHN`
 - **Fairy Fencer F ADVENT DARK FORCE** - `CUSA04853` - version `01.00` - `JSON`
 - **FAIRY TAIL** - `CUSA17573` - version `01.05` - `JSON`
@@ -2296,8 +2294,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **FINAL FANTASY III** - `CUSA33826` - version `01.02` - `JSON`
 - **FINAL FANTASY IV** - `CUSA33830` - version `01.03` - `JSON`
 - **FINAL FANTASY IX** - `CUSA08877` - version `01.00` - `JSON`
-- **Final Fantasy IX** - `CUSA08877` - version `01.00` - `MC4`
 - **FINAL FANTASY IX** - `CUSA08877` - version `01.00` - `MC4`
+- **Final Fantasy IX** - `CUSA08877` - version `01.00` - `MC4`
 - **FINAL FANTASY IX** - `CUSA08877` - version `01.00` - `SHN`
 - **Final Fantasy Type 0 HD** - `CUSA00937` - version `01.00` - `MC4`
 - **FINAL FANTASY TYPE-0 HD** - `CUSA00937` - version `01.00` - `JSON`
@@ -2320,12 +2318,12 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Final Fantasy XII The Zodiac Age 最终幻想12 黄道纪元** - `CUSA08116` - version `01.08` - `JSON`
 - **Final Fantasy XII: The Zodiac Age** - `CUSA05531` - version `01.00` - `MC4`
 - **Final Fantasy XV** - `CUSA01615` - version `01.00` - `JSON`
-- **Final Fantasy XV** - `CUSA01615` - version `01.00` - `MC4`
 - **FINAL FANTASY XV** - `CUSA01615` - version `01.00` - `MC4`
+- **Final Fantasy XV** - `CUSA01615` - version `01.00` - `MC4`
 - **FINAL FANTASY XV** - `CUSA01615` - version `01.00` - `SHN`
 - **Final Fantasy XV** - `CUSA01615` - version `01.23` - `JSON`
-- **FINAL FANTASY XV** - `CUSA01615` - version `01.23` - `MC4`
 - **Final Fantasy XV** - `CUSA01615` - version `01.23` - `MC4`
+- **FINAL FANTASY XV** - `CUSA01615` - version `01.23` - `MC4`
 - **FINAL FANTASY XV** - `CUSA01615` - version `01.23` - `SHN`
 - **FINAL FANTASY XV** - `CUSA01615` - version `01.29` - `JSON`
 - **FINAL FANTASY XV POCKET EDITION HD** - `CUSA12648` - version `01.01` - `JSON`
@@ -2336,6 +2334,7 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **FINAL FANTASY Ⅻ THE ZODIAC AGE** - `CUSA05532` - version `01.07` - `JSON`
 - **FINAL FANTASY Ⅻ THE ZODIAC AGE** - `CUSA05532` - version `01.07` - `MC4`
 - **FINAL FANTASY Ⅻ THE ZODIAC AGE** - `CUSA05532` - version `01.07` - `SHN`
+- **FINAL FANTASY Ⅻ THE ZODIAC AGE** - `CUSA05532` - version `01.08` - `JSON`
 - **Final Fight 1-Remake** - `CUSA99816` - version `01.00` - `JSON`
 - **Final Fight 1-Remake** - `CUSA99816` - version `01.00` - `SHN`
 - **Final Vendetta** - `CUSA32946` - version `01.00` - `MC4`
@@ -2529,8 +2528,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **God Of War Ragnarok** - `CUSA34388` - version `06.05` - `MC4`
 - **God Of War Ragnarok** - `CUSA34388` - version `06.05` - `SHN`
 - **God of War Ragnarok** - `CUSA34390` - version `02.00` - `JSON`
-- **God Of War Ragnarok** - `CUSA34390` - version `02.00` - `MC4`
 - **God of War Ragnarok** - `CUSA34390` - version `02.00` - `MC4`
+- **God Of War Ragnarok** - `CUSA34390` - version `02.00` - `MC4`
 - **God Of War Ragnarok** - `CUSA34390` - version `02.00` - `SHN`
 - **God of War Ragnarok** - `CUSA34390` - version `02.04` - `JSON`
 - **God of War Ragnarok** - `CUSA34390` - version `03.00` - `JSON`
@@ -2884,8 +2883,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Judgment** - `CUSA13197` - version `01.09` - `SHN`
 - **Jujutsu Kaisen Cursed Clash** - `CUSA35844` - version `01.01` - `JSON`
 - **JUMP FORCE** - `CUSA11638` - version `03.01` - `JSON`
-- **JUMP FORCE** - `CUSA11638` - version `03.01` - `MC4`
 - **Jump Force** - `CUSA11638` - version `03.01` - `MC4`
+- **JUMP FORCE** - `CUSA11638` - version `03.01` - `MC4`
 - **JUMP FORCE** - `CUSA11638` - version `03.01` - `SHN`
 - **Jurassic World Evolution 2** - `CUSA27319` - version `01.03` - `JSON`
 - **Jurassic World Evolution 2** - `CUSA27321` - version `01.12` - `JSON`
@@ -2990,8 +2989,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Knack 2** - `CUSA08014` - version `01.01` - `JSON`
 - **KNACK 2** - `CUSA08014` - version `01.01` - `SHN`
 - **KNACK 2** - `CUSA08014` - version `01.01` - `JSON` - `game.elf`
-- **KNACK 2** - `CUSA08014` - version `01.01` - `MC4` - `game.elf`
 - **Knack 2** - `CUSA08014` - version `01.01` - `MC4` - `game.elf`
+- **KNACK 2** - `CUSA08014` - version `01.01` - `MC4` - `game.elf`
 - **KNACK 2** - `CUSA08014` - version `01.01` - `SHN` - `game.elf`
 - **KNACK™ 2** - `CUSA07670` - version `01.01` - `SHN`
 - **KNACK™ 2** - `CUSA07670` - version `01.01` - `JSON` - `game.elf`
@@ -3775,8 +3774,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.03` - `JSON`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.03` - `SHN`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.05` - `JSON`
-- **Resident Evil 3** - `CUSA14168` - version `01.06` - `MC4`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.06` - `MC4`
+- **Resident Evil 3** - `CUSA14168` - version `01.06` - `MC4`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.06` - `SHN`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.07` - `SHN`
 - **Resident Evil 3 - Nemesis (USA)** - `SLUS00923` - version `01.00` - `JSON`
@@ -3806,8 +3805,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Resident Evil 4 Remake** - `CUSA33388` - version `1.04` - `MC4`
 - **Resident Evil 5** - `CUSA04437` - version `01.00` - `JSON`
 - **RESIDENT EVIL 6** - `CUSA03840` - version `01.01` - `JSON`
-- **RESIDENT EVIL 6** - `CUSA03856` - version `01.00` - `JSON`
 - **Resident Evil 6** - `CUSA03856` - version `01.00` - `JSON`
+- **RESIDENT EVIL 6** - `CUSA03856` - version `01.00` - `JSON`
 - **RESIDENT EVIL 6** - `CUSA03856` - version `01.00` - `MC4`
 - **RESIDENT EVIL 6** - `CUSA03856` - version `01.00` - `SHN`
 - **RESIDENT EVIL 6** - `CUSA03856` - version `01.01` - `JSON`
@@ -3824,8 +3823,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **RESIDENT EVIL 7 biohazard** - `CUSA03842` - version `01.11` - `MC4`
 - **RESIDENT EVIL 7 biohazard** - `CUSA03842` - version `01.11` - `SHN`
 - **Resident Evil 7 Biohazard Gold Edition** - `CUSA09473` - version `01.00` - `JSON`
-- **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
 - **Resident Evil 7 Biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
+- **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.00` - `SHN`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.01` - `JSON`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.01` - `MC4`
@@ -3982,8 +3981,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Scarface - The World is Yours** - `SLUS21111` - version `01.01` - `SHN`
 - **SCARLET NEXUS** - `CUSA25132` - version `01.05` - `JSON`
 - **Scarlet Nexus** - `CUSA25132` - version `01.05` - `JSON`
-- **Scarlet Nexus** - `CUSA25269` - version `01.05` - `JSON`
 - **SCARLET NEXUS** - `CUSA25269` - version `01.05` - `JSON`
+- **Scarlet Nexus** - `CUSA25269` - version `01.05` - `JSON`
 - **ScourgeBringer** - `CUSA25478` - version `01.60` - `MC4`
 - **SCUS97213** - `SCUS97213` - version `01.02` - `SHN`
 - **Sd Gundam G Generation Cross Rays** - `CUSA16319` - version `01.65` - `JSON`
@@ -4029,8 +4028,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Shadow of the Tomb Raider** - `CUSA10872` - version `01.01` - `JSON`
 - **Shadow of the Tomb Raider** - `CUSA10872` - version `02.00` - `JSON`
 - **Shadow of the Tomb Raider** - `CUSA10872` - version `02.01` - `JSON`
-- **Shadow of the Tomb Raider** - `CUSA10872` - version `02.01` - `MC4`
 - **Shadow Of The Tomb Raider** - `CUSA10872` - version `02.01` - `MC4`
+- **Shadow of the Tomb Raider** - `CUSA10872` - version `02.01` - `MC4`
 - **Shadow of the Tomb Raider** - `CUSA10872` - version `02.01` - `SHN`
 - **Shadow of Tomb Raider (Definitive Edition)** - `CUSA10872` - version `01.00` - `MC4`
 - **Shadow Warrior 2** - `CUSA05648` - version `01.06` - `JSON`
@@ -4151,8 +4150,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Sniper Elite 3** - `CUSA00378` - version `01.00` - `JSON`
 - **Sniper Elite 3** - `CUSA00378` - version `01.00` - `MC4`
 - **Sniper Elite 3** - `CUSA00378` - version `01.00` - `SHN`
-- **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.00` - `MC4`
 - **Sniper Elite 3 Ultimate edition** - `CUSA01796` - version `01.00` - `MC4`
+- **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.00` - `MC4`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.00` - `SHN`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.01` - `JSON`
 - **Sniper Elite 3 Ultimate edition** - `CUSA01796` - version `01.01` - `MC4`
@@ -4264,8 +4263,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `JSON`
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `MC4`
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `SHN`
-- **Star Ocean The Second story R** - `CUSA40651` - version `01.01` - `MC4`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.01` - `MC4`
+- **Star Ocean The Second story R** - `CUSA40651` - version `01.01` - `MC4`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.01` - `SHN`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.10` - `JSON`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.10` - `MC4`
@@ -4537,8 +4536,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **The Last of Us™ Remastered** - `CUSA00557` - version `01.10` - `SHN`
 - **The Last of Us™ Remastered** - `CUSA00557` - version `01.11` - `JSON`
 - **THE LAST REMNANT Remastered** - `CUSA11846` - version `01.03` - `JSON`
-- **THE LAST REMNANT Remastered** - `CUSA11846` - version `01.03` - `MC4`
 - **The Last Remnant Remastered** - `CUSA11846` - version `01.03` - `MC4`
+- **THE LAST REMNANT Remastered** - `CUSA11846` - version `01.03` - `MC4`
 - **THE LAST REMNANT Remastered** - `CUSA11846` - version `01.03` - `SHN`
 - **The Last Stand: Aftermath** - `CUSA29191` - version `01.01` - `JSON`
 - **The Last Stand: Aftermath** - `CUSA29192` - version `01.01` - `JSON`
@@ -4692,6 +4691,7 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Tomb Raider 1,2,3 Remastered** - `CUSA43774` - version `01.02` - `JSON`
 - **Tomb Raider 1,2,3 Remastered** - `CUSA43774` - version `01.02` - `SHN`
 - **Tomb Raider 1,2,3 Remastered** - `CUSA43774` - version `01.04` - `SHN`
+- **Tomb Raider IV-VI Remastered - Custom Cheats** - `CUSA44839` - version `01.05` - `JSON`
 - **Tomb Raider I–III Remastered** - `CUSA43774` - version `01.01` - `JSON`
 - **Tomb Raider: Definitive Edition** - `CUSA00109` - version `01.01` - `JSON`
 - **Tomb Raider: Definitive Edition** - `CUSA00109` - version `01.01` - `MC4`
@@ -4752,8 +4752,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Two Point Hospital** - `CUSA15884` - version `01.02` - `JSON`
 - **Ultra Age** - `CUSA14637` - version `02.02` - `JSON`
 - **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `JSON`
-- **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `MC4`
 - **Umbrella Corps** - `CUSA03109` - version `01.06` - `MC4`
+- **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `MC4`
 - **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `SHN`
 - **Uncharted 4** - `CUSA00917` - version `01.00` - `JSON`
 - **Uncharted 4** - `CUSA00917` - version `01.00` - `MC4`
@@ -5021,8 +5021,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **YAKUZA KIWAMI** - `CUSA07615` - version `01.09` - `MC4`
 - **YAKUZA KIWAMI** - `CUSA07615` - version `01.09` - `SHN`
 - **YAKUZA KIWAMI 2** - `CUSA10706` - version `01.00` - `JSON`
-- **Yakuza Kiwami 2** - `CUSA10706` - version `01.04` - `MC4`
 - **YAKUZA KIWAMI 2** - `CUSA10706` - version `01.04` - `MC4`
+- **Yakuza Kiwami 2** - `CUSA10706` - version `01.04` - `MC4`
 - **YAKUZA KIWAMI 2** - `CUSA10706` - version `01.04` - `SHN`
 - **Yakuza Like a Dragon** - `CUSA16745` - version `01.01` - `MC4`
 - **Yakuza: Like A Dragon** - `CUSA16734` - version `01.10` - `JSON`
@@ -5053,8 +5053,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Zen Pinball 2** - `CUSA00186` - version `01.16` - `SHN`
 - **Zenith** - `CUSA04324` - version `01.01` - `MC4`
 - **ZOMBI** - `CUSA03535` - version `01.00` - `JSON`
-- **Zombi** - `CUSA03535` - version `01.01` - `MC4`
 - **ZOMBI** - `CUSA03535` - version `01.01` - `MC4`
+- **Zombi** - `CUSA03535` - version `01.01` - `MC4`
 - **ZOMBI** - `CUSA03535` - version `01.01` - `SHN`
 - **Zombie Army 4: Dead War** - `CUSA12596` - version `01.07` - `SHN` - `2`
 - **Zombie Army 4: Dead War** - `CUSA12596` - version `01.07` - `JSON`
