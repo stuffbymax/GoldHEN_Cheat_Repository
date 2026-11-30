@@ -37,16 +37,81 @@
     tbody tr:last-child td { border-bottom: 0; }
     tbody tr:hover { background: #191e29; }
     code { color: #b7ceff; }
+    .game-link {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: #b7ceff;
+      font: inherit;
+      text-align: left;
+      text-decoration: underline;
+      text-decoration-color: #667da8;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+    .game-link:hover { color: #fff; }
+    .game-link:focus-visible { outline: 2px solid #79a8ff; outline-offset: 3px; }
+    .game-title-cell { display: flex; align-items: center; gap: 10px; min-width: 190px; }
+    .game-cover-link, .missing-artwork {
+      display: inline-flex;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 60px;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 4px;
+      background: #10131a;
+    }
+    .game-cover { width: 42px; height: 60px; object-fit: cover; }
+    .missing-artwork { color: #aab3c5; font-size: .65rem; text-align: center; }
+    dialog {
+      width: min(680px, calc(100% - 32px));
+      max-height: min(85vh, 800px);
+      padding: 24px;
+      border: 1px solid #394255;
+      border-radius: 12px;
+      background: #191e29;
+      color: inherit;
+    }
+    dialog::backdrop { background: rgb(0 0 0 / 75%); }
+    .details-header { display: flex; justify-content: space-between; gap: 16px; }
+    .details-header h2 { margin: 0; }
+    .close-button {
+      align-self: flex-start;
+      padding: 6px 10px;
+      border: 1px solid #394255;
+      border-radius: 6px;
+      background: #10131a;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    #game-artwork {
+      display: block;
+      width: min(100%, 400px);
+      max-height: 360px;
+      margin: 20px auto 8px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    #artwork-caption { margin: 0; text-align: center; font-size: .9rem; }
+    #artwork-caption a { color: #b7ceff; }
+    #cheat-list { padding-left: 22px; }
+    #cheat-list li { margin: 8px 0; }
+    .cheat-formats { margin-left: 8px; color: #aab3c5; font-size: .9rem; }
+    #artwork-status, #cheat-status { color: #aab3c5; }
     @media (max-width: 600px) {
       main { margin: 28px auto; }
       th, td { padding: 10px; }
+      dialog { padding: 18px; }
     }
   </style>
 </head>
 <body>
   <main>
     <h1>Available Games</h1>
-    <p>Search game titles, title IDs, versions, cheat formats, and process names.</p>
+    <p>Search game titles, title IDs, versions, cheat formats, and process names. Wikipedia artwork is shown when an article has an image.</p>
     <div class="search">
       <label for="game-search">Search the catalog</label>
       <input id="game-search" type="search" autocomplete="off"
@@ -62,31 +127,145 @@
       </table>
     </div>
   </main>
+  <dialog id="game-details" aria-labelledby="details-title">
+    <div class="details-header">
+      <h2 id="details-title"></h2>
+      <button class="close-button" id="close-details" type="button" aria-label="Close game details">Close</button>
+    </div>
+    <p id="details-meta"></p>
+    <img id="game-artwork" alt="" hidden>
+    <p id="artwork-status" aria-live="polite">Looking for artwork on Wikipedia…</p>
+    <p id="artwork-caption" hidden><a id="wikipedia-link" target="_blank" rel="noopener noreferrer"></a></p>
+    <h3>Available cheats</h3>
+    <p id="cheat-status"></p>
+    <ul id="cheat-list"></ul>
+  </dialog>
   <script id="games-data" type="application/json">__GAME_DATA__</script>
+  <script id="cheat-data" type="application/json">__CHEAT_DATA__</script>
   <script>
     const games = JSON.parse(document.getElementById("games-data").textContent);
+    const cheatData = JSON.parse(document.getElementById("cheat-data").textContent);
     const search = document.getElementById("game-search");
     const list = document.getElementById("game-list");
     const count = document.getElementById("result-count");
+    const details = document.getElementById("game-details");
+    const artwork = document.getElementById("game-artwork");
+    const artworkStatus = document.getElementById("artwork-status");
+    const wikipediaCaption = document.getElementById("artwork-caption");
+    const wikipediaLink = document.getElementById("wikipedia-link");
+    const cheatList = document.getElementById("cheat-list");
+    const cheatStatus = document.getElementById("cheat-status");
+
+    function gameKey(titleId, version, process) {
+      return `${titleId.toUpperCase()}|${version}|${process.toLocaleLowerCase()}`;
+    }
+
+    function createArtworkLink(artworkInfo, name) {
+      if (!artworkInfo) {
+        const placeholder = document.createElement("span");
+        placeholder.className = "missing-artwork";
+        placeholder.textContent = "No image";
+        return placeholder;
+      }
+
+      const link = document.createElement("a");
+      link.className = "game-cover-link";
+      link.href = artworkInfo.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.title = `View ${artworkInfo.title} on Wikipedia`;
+      const image = document.createElement("img");
+      image.className = "game-cover";
+      image.loading = "lazy";
+      image.src = artworkInfo.image;
+      image.alt = `${name} artwork from Wikipedia`;
+      image.addEventListener("error", () => {
+        const placeholder = document.createElement("span");
+        placeholder.className = "missing-artwork";
+        placeholder.textContent = "Image unavailable";
+        link.replaceWith(placeholder);
+      }, { once: true });
+      link.append(image);
+      return link;
+    }
+
+    function showWikipediaArtwork(artworkInfo, name) {
+      if (!artworkInfo) {
+        artworkStatus.textContent = "No Wikipedia image was found for this game.";
+        return;
+      }
+      artwork.onerror = () => {
+        artwork.hidden = true;
+        artworkStatus.hidden = false;
+        artworkStatus.textContent = "The Wikipedia image could not be displayed.";
+      };
+      artwork.alt = `${name} artwork from Wikipedia`;
+      artwork.src = artworkInfo.image;
+      artwork.hidden = false;
+      artworkStatus.hidden = true;
+      wikipediaLink.href = artworkInfo.url;
+      wikipediaLink.textContent = `Source file: ${artworkInfo.title} (Wikipedia)`;
+      wikipediaCaption.hidden = false;
+    }
+
+    function showGameDetails(game) {
+      const [name, titleId, version, , process, artworkInfo] = game;
+      const data = cheatData[gameKey(titleId, version, process)];
+      document.getElementById("details-title").textContent = name;
+      document.getElementById("details-meta").textContent =
+        `${titleId} · Version ${version} · Process ${process} · Formats: ${data?.formats.join(", ") ?? "unknown"}`;
+      artwork.hidden = true;
+      artwork.removeAttribute("src");
+      artworkStatus.hidden = false;
+      artworkStatus.textContent = "Looking for artwork on Wikipedia…";
+      wikipediaCaption.hidden = true;
+      cheatList.replaceChildren();
+
+      const cheats = data?.cheats ?? [];
+      cheatStatus.textContent = cheats.length
+        ? ""
+        : data?.formats.includes("SHN")
+          ? "Cheat names are not available in the catalog for this file format."
+          : "No named cheats were found for this game version.";
+      for (const cheat of cheats) {
+        const item = document.createElement("li");
+        item.append(document.createTextNode(cheat.name));
+        const formats = document.createElement("span");
+        formats.className = "cheat-formats";
+        formats.textContent = cheat.formats.join(", ");
+        item.append(formats);
+        cheatList.append(item);
+      }
+
+      details.showModal();
+      showWikipediaArtwork(artworkInfo, name);
+    }
 
     function renderGames() {
       const query = search.value.trim().toLocaleLowerCase();
       const matches = games.filter(game =>
-        !query || game.some(value => value.toLocaleLowerCase().includes(query))
+        !query || game.slice(0, 5).some(value => value.toLocaleLowerCase().includes(query))
       );
       const fragment = document.createDocumentFragment();
 
-      for (const [name, titleId, version, format, process] of matches) {
+      for (const [name, titleId, version, format, process, artworkInfo] of matches) {
         const row = document.createElement("tr");
-        for (const [index, value] of [name, titleId, version, format, process].entries()) {
+        const titleCell = document.createElement("td");
+        titleCell.className = "game-title-cell";
+        titleCell.append(createArtworkLink(artworkInfo, name));
+        const titleButton = document.createElement("button");
+        titleButton.className = "game-link";
+        titleButton.type = "button";
+        titleButton.textContent = name;
+        titleButton.addEventListener("click", () => showGameDetails([name, titleId, version, format, process, artworkInfo]));
+        titleCell.append(titleButton);
+        row.append(titleCell);
+
+        for (const value of [titleId, version, format, process]) {
           const cell = document.createElement("td");
-          if (index > 0) {
-            const code = document.createElement("code");
-            code.textContent = value;
-            cell.append(code);
-          } else {
-            cell.textContent = value;
-          }
+          const code = document.createElement("code");
+          code.textContent = value;
+          cell.append(code);
           row.append(cell);
         }
         fragment.append(row);
@@ -97,6 +276,7 @@
     }
 
     search.addEventListener("input", renderGames);
+    document.getElementById("close-details").addEventListener("click", () => details.close());
     renderGames();
   </script>
 </body>

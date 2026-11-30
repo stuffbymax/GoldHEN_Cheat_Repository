@@ -5,7 +5,7 @@ _Cheat Menu allows you bring up a Menu while in-game for you to select cheats._
 _Zip URL: https://github.com/GoldHEN/GoldHEN_Cheat_Repository/archive/refs/heads/main.zip_
 
 # Searchable Game Catalog
-The searchable [game catalog](../index.html) can be searched by game title, title ID, version, cheat format, or process name. To generate the website manually after updating `GAMES.md`, run:
+The searchable [game catalog](../index.html) can be searched by game title, title ID, version, cheat format, or process name. Click a game title to see its available named cheats; Wikipedia thumbnails are embedded when the generator finds an image for that game, and each thumbnail links to its Wikipedia source file for attribution. The generator needs internet access to query Wikipedia. To generate the website manually after updating `GAMES.md`, run:
 
 ```sh
 python .ci/generate-games-website.py
