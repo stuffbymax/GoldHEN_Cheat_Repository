@@ -1,6 +1,6 @@
 # Available Games
 
-This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN cheat files in this repository.
+This catalog lists 5077 unique game/version entries from the JSON, MC4, and SHN cheat files in this repository.
 
 - **#KILLALLZOMBIES** - `CUSA00849` - version `01.00` - `JSON`
 - **.hack//G.U Last Recode [Vol.1 Rebirth]** - `CUSA07691` - version `01.00` - `JSON` - `hackGU_vol1.elf`
@@ -13,8 +13,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **2Dark** - `CUSA04802` - version `01.00` - `MC4`
 - **2Dark** - `CUSA04802` - version `01.00` - `SHN`
 - **7 Days to Die** - `CUSA03446` - version `01.18` - `JSON`
-- **7 Days To Die** - `CUSA03446` - version `01.18` - `MC4`
 - **7 Days to Die** - `CUSA03446` - version `01.18` - `MC4`
+- **7 Days To Die** - `CUSA03446` - version `01.18` - `MC4`
 - **7 Days to Die** - `CUSA03446` - version `01.18` - `SHN`
 - **7 Days To Die** - `CUSA03455` - version `01.00` - `JSON`
 - **7 Days to Die** - `CUSA03455` - version `01.00` - `MC4`
@@ -97,8 +97,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Alien: Isolation** - `CUSA00362` - version `01.04` - `MC4`
 - **Alien: Isolation** - `CUSA00362` - version `01.04` - `SHN`
 - **Alienation** - `CUSA00062` - version `01.06` - `JSON`
-- **ALIENATION** - `CUSA00062` - version `01.06` - `MC4`
 - **Alienation** - `CUSA00062` - version `01.06` - `MC4`
+- **ALIENATION** - `CUSA00062` - version `01.06` - `MC4`
 - **Alienation** - `CUSA00062` - version `01.06` - `SHN`
 - **Aliens Fireteam Elite** - `CUSA27462` - version `01.34` - `JSON`
 - **Aliens Fireteam Elite** - `CUSA27462` - version `01.34` - `MC4`
@@ -1552,8 +1552,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DAYS GONE** - `CUSA08966` - version `01.81` - `SHN`
 - **DAYS GONE** - `CUSA09175` - version `01.00` - `JSON`
 - **DAYS GONE** - `CUSA09175` - version `01.51` - `JSON`
-- **Days Gone** - `CUSA09175` - version `01.51` - `MC4`
 - **DAYS GONE** - `CUSA09175` - version `01.51` - `MC4`
+- **Days Gone** - `CUSA09175` - version `01.51` - `MC4`
 - **DAYS GONE** - `CUSA09175` - version `01.51` - `SHN`
 - **DAYS GONE** - `CUSA09175` - version `01.61` - `JSON`
 - **DAYS GONE** - `CUSA09175` - version `01.80` - `JSON`
@@ -1571,8 +1571,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Dead Cells** - `CUSA10484` - version `01.51` - `MC4`
 - **Dead Cells** - `CUSA10484` - version `01.51` - `SHN`
 - **Dead Cells** - `CUSA11253` - version `01.17` - `JSON`
-- **Dead Cells** - `CUSA11253` - version `01.39` - `MC4`
 - **DEAD CELLS** - `CUSA11253` - version `01.39` - `MC4`
+- **Dead Cells** - `CUSA11253` - version `01.39` - `MC4`
 - **Dead Cells** - `CUSA11253` - version `01.39` - `SHN`
 - **Dead Cells** - `CUSA11253` - version `01.43` - `JSON`
 - **Dead Cells** - `CUSA11253` - version `01.43` - `MC4`
@@ -1614,8 +1614,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DEAD OR ALIVE Xtreme 3 Fortune** - `CUSA04555` - version `01.16` - `MC4`
 - **DEAD OR ALIVE Xtreme 3 Fortune** - `CUSA04555` - version `01.16` - `SHN`
 - **DEAD OR ALIVE Xtreme 3 Fortune** - `CUSA04555` - version `01.19` - `JSON`
-- **DEAD RISING** - `CUSA04513` - version `01.00` - `JSON`
 - **Dead Rising** - `CUSA04513` - version `01.00` - `JSON`
+- **DEAD RISING** - `CUSA04513` - version `01.00` - `JSON`
 - **DEAD RISING** - `CUSA04513` - version `01.00` - `MC4`
 - **DEAD RISING** - `CUSA04513` - version `01.00` - `SHN`
 - **Dead Rising 1** - `CUSA04513` - version `01.00` - `MC4`
@@ -1652,8 +1652,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DEATH STRANDING** - `CUSA11260` - version `01.13` - `SHN`
 - **DEATH STRANDING** - `CUSA12605` - version `01.01` - `MC4`
 - **DEATH STRANDING** - `CUSA12605` - version `01.01` - `SHN`
-- **DEATH STRANDING** - `CUSA12605` - version `01.02` - `MC4`
 - **Death Stranding** - `CUSA12605` - version `01.02` - `MC4`
+- **DEATH STRANDING** - `CUSA12605` - version `01.02` - `MC4`
 - **DEATH STRANDING** - `CUSA12605` - version `01.02` - `SHN`
 - **DEATH STRANDING** - `CUSA12605` - version `01.12` - `JSON`
 - **DEATH STRANDING** - `CUSA12605` - version `01.12` - `MC4`
@@ -1836,8 +1836,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DOOM Eternal** - `CUSA13338` - version `01.02` - `SHN`
 - **DOOM Eternal** - `CUSA13338` - version `01.23` - `JSON`
 - **DOOM Eternal** - `CUSA13338` - version `01.25` - `JSON`
-- **Doom Eternal** - `CUSA13338` - version `01.25` - `MC4`
 - **DOOM Eternal** - `CUSA13338` - version `01.25` - `MC4`
+- **Doom Eternal** - `CUSA13338` - version `01.25` - `MC4`
 - **DOOM Eternal** - `CUSA13338` - version `01.25` - `SHN`
 - **DORAEMON STORY OF SEASONS** - `CUSA18501` - version `01.10` - `JSON`
 - **Double Dragon 4** - `CUSA07236` - version `01.00` - `MC4`
@@ -1853,8 +1853,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.00` - `MC4`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.00` - `SHN`
 - **Dragon Ball Xenoverse 2** - `CUSA05088` - version `01.15` - `JSON`
-- **Dragon Ball Xenoverse 2** - `CUSA05088` - version `01.15` - `MC4`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.15` - `MC4`
+- **Dragon Ball Xenoverse 2** - `CUSA05088` - version `01.15` - `MC4`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.15` - `SHN`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.29` - `JSON`
 - **DRAGON BALL XENOVERSE 2** - `CUSA05088` - version `01.37` - `MC4`
@@ -2164,8 +2164,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **F.I.S.T.** - `CUSA28373` - version `01.20` - `MC4`
 - **F.I.S.T.** - `CUSA28373` - version `01.20` - `SHN`
 - **Fade to Silence** - `CUSA11485` - version `01.05` - `JSON`
-- **Fade to Silence** - `CUSA11485` - version `01.05` - `MC4`
 - **Fade To Silence** - `CUSA11485` - version `01.05` - `MC4`
+- **Fade to Silence** - `CUSA11485` - version `01.05` - `MC4`
 - **Fade to Silence** - `CUSA11485` - version `01.05` - `SHN`
 - **Fairy Fencer F ADVENT DARK FORCE** - `CUSA04853` - version `01.00` - `JSON`
 - **FAIRY TAIL** - `CUSA17573` - version `01.05` - `JSON`
@@ -2501,8 +2501,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **God Of War Ragnarok** - `CUSA34386` - version `06.05` - `MC4`
 - **God Of War Ragnarok** - `CUSA34386` - version `06.05` - `SHN`
 - **God of War Ragnarok** - `CUSA34388` - version `02.00` - `JSON`
-- **God Of War Ragnarok** - `CUSA34388` - version `02.00` - `MC4`
 - **God of War Ragnarok** - `CUSA34388` - version `02.00` - `MC4`
+- **God Of War Ragnarok** - `CUSA34388` - version `02.00` - `MC4`
 - **God Of War Ragnarok** - `CUSA34388` - version `02.00` - `SHN`
 - **God of War Ragnarok** - `CUSA34388` - version `02.04` - `JSON`
 - **God of War Ragnarok** - `CUSA34388` - version `03.00` - `JSON`
@@ -2666,8 +2666,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Green Hell** - `CUSA26546` - version `01.03` - `SHN`
 - **Grid Legends** - `CUSA28260` - version `06.01` - `MC4`
 - **GRID Legends** - `CUSA28261` - version `03.11` - `JSON`
-- **Grid Legends** - `CUSA28261` - version `06.01` - `MC4`
 - **GRID Legends** - `CUSA28261` - version `06.01` - `MC4`
+- **Grid Legends** - `CUSA28261` - version `06.01` - `MC4`
 - **GRID Legends** - `CUSA28261` - version `06.01` - `SHN`
 - **GRIME** - `CUSA27309` - version `01.12` - `JSON`
 - **Grounded** - `CUSA42556` - version `01.14` - `JSON`
@@ -3659,8 +3659,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Prodeus** - `CUSA31340` - version `01.06` - `MC4`
 - **Prodeus** - `CUSA31340` - version `01.06` - `SHN`
 - **Project CARS 3** - `CUSA20100` - version `01.12` - `JSON`
-- **Project Cars 3** - `CUSA20100` - version `01.12` - `MC4`
 - **Project CARS 3** - `CUSA20100` - version `01.12` - `MC4`
+- **Project Cars 3** - `CUSA20100` - version `01.12` - `MC4`
 - **Project CARS 3** - `CUSA20100` - version `01.12` - `SHN`
 - **Project Warlock** - `CUSA19361` - version `01.04` - `JSON`
 - **Prototype 2** - `CUSA01765` - version `01.00` - `MC4`
@@ -3710,6 +3710,7 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Ravenswatch** - `CUSA46987` - version `01.03` - `JSON`
 - **Rayman Legends** - `CUSA00031` - version `01.00` - `MC4`
 - **Rayman Legends** - `CUSA00069` - version `01.00` - `JSON`
+- **Rayman Legends** - `CUSA00069` - version `01.01` - `JSON`
 - **Rayman® Legends** - `CUSA00031` - version `01.00` - `SHN` - `2`
 - **Rayman® Legends** - `CUSA00031` - version `01.00` - `JSON`
 - **Rayman® Legends** - `CUSA00031` - version `01.00` - `MC4`
@@ -3774,8 +3775,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.03` - `JSON`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.03` - `SHN`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.05` - `JSON`
-- **RESIDENT EVIL 3** - `CUSA14168` - version `01.06` - `MC4`
 - **Resident Evil 3** - `CUSA14168` - version `01.06` - `MC4`
+- **RESIDENT EVIL 3** - `CUSA14168` - version `01.06` - `MC4`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.06` - `SHN`
 - **RESIDENT EVIL 3** - `CUSA14168` - version `01.07` - `SHN`
 - **Resident Evil 3 - Nemesis (USA)** - `SLUS00923` - version `01.00` - `JSON`
@@ -3823,8 +3824,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **RESIDENT EVIL 7 biohazard** - `CUSA03842` - version `01.11` - `MC4`
 - **RESIDENT EVIL 7 biohazard** - `CUSA03842` - version `01.11` - `SHN`
 - **Resident Evil 7 Biohazard Gold Edition** - `CUSA09473` - version `01.00` - `JSON`
-- **Resident Evil 7 Biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
+- **Resident Evil 7 Biohazard Gold Edition** - `CUSA09473` - version `01.00` - `MC4`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.00` - `SHN`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.01` - `JSON`
 - **RESIDENT EVIL 7 biohazard Gold Edition** - `CUSA09473` - version `01.01` - `MC4`
@@ -3863,8 +3864,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **RESIDENT EVIL REVELATIONS 2** - `CUSA01133` - version `01.04` - `MC4`
 - **RESIDENT EVIL REVELATIONS 2** - `CUSA01133` - version `01.04` - `SHN`
 - **RESIDENT EVIL REVELATIONS 2** - `CUSA01141` - version `01.05` - `JSON`
-- **RESIDENT EVIL REVELATIONS 2** - `CUSA01141` - version `01.05` - `MC4`
 - **Resident Evil Revelations 2** - `CUSA01141` - version `01.05` - `MC4`
+- **RESIDENT EVIL REVELATIONS 2** - `CUSA01141` - version `01.05` - `MC4`
 - **RESIDENT EVIL REVELATIONS 2** - `CUSA01141` - version `01.05` - `SHN`
 - **RESIDENT EVIL UMBRELLA CORPS** - `CUSA03498` - version `01.06` - `JSON`
 - **Resident Evil Village** - `CUSA18008` - version `01.01` - `SHN` - `2`
@@ -3958,8 +3959,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Salt and Sanctuary** - `CUSA02353` - version `01.04` - `MC4`
 - **Salt and Sanctuary** - `CUSA02353` - version `01.04` - `SHN`
 - **Salt and Sanctuary** - `CUSA02353` - version `01.05` - `JSON`
-- **salt and sanctuary** - `CUSA02353` - version `01.05` - `MC4`
 - **Salt and Sanctuary** - `CUSA02353` - version `01.05` - `MC4`
+- **salt and sanctuary** - `CUSA02353` - version `01.05` - `MC4`
 - **Salt and Sanctuary** - `CUSA02353` - version `01.05` - `SHN`
 - **Samurai Aces** - `SLES53872` - version `01.00` - `JSON`
 - **Samurai Aces** - `SLES53872` - version `01.00` - `SHN`
@@ -4066,8 +4067,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Shooting Love-Trizeal** - `SLPM62726` - version `01.00` - `SHN`
 - **Shovel Knight** - `CUSA01867` - version `01.07` - `JSON`
 - **Shovel Knight** - `CUSA01867` - version `01.07` - `SHN`
-- **sifu** - `CUSA25761` - version `01.11` - `JSON`
 - **SIFU** - `CUSA25761` - version `01.11` - `JSON`
+- **sifu** - `CUSA25761` - version `01.11` - `JSON`
 - **SIFU** - `CUSA25761` - version `01.16` - `JSON`
 - **SIFU** - `CUSA25761` - version `01.16` - `MC4`
 - **SIFU** - `CUSA25761` - version `01.16` - `SHN`
@@ -4154,8 +4155,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.00` - `MC4`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.00` - `SHN`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.01` - `JSON`
-- **Sniper Elite 3 Ultimate edition** - `CUSA01796` - version `01.01` - `MC4`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.01` - `MC4`
+- **Sniper Elite 3 Ultimate edition** - `CUSA01796` - version `01.01` - `MC4`
 - **Sniper Elite 3 Ultimate Edition** - `CUSA01796` - version `01.01` - `SHN`
 - **Sniper Elite 4** - `CUSA04099` - version `01.00` - `JSON`
 - **Sniper Elite 4** - `CUSA04099` - version `01.15` - `JSON`
@@ -4205,8 +4206,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Sonic Chapolin** - `SLUS18251` - version `01.00` - `JSON`
 - **Sonic Colors: Ultimate** - `CUSA19351` - version `01.05` - `JSON`
 - **SONIC FORCES** - `CUSA05674` - version `01.01` - `JSON`
-- **SONIC FORCES** - `CUSA05674` - version `01.01` - `MC4`
 - **Sonic Forces** - `CUSA05674` - version `01.01` - `MC4`
+- **SONIC FORCES** - `CUSA05674` - version `01.01` - `MC4`
 - **SONIC FORCES** - `CUSA05674` - version `01.01` - `SHN`
 - **SONIC FRONTIER** - `CUSA28194` - version `01.30` - `MC4`
 - **SONIC FRONTIERS** - `CUSA28194` - version `01.10` - `JSON`
@@ -4263,8 +4264,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `JSON`
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `MC4`
 - **STAR OCEAN THE DIVINE FORCE** - `CUSA31855` - version `01.02` - `SHN`
-- **Star Ocean The Second Story R** - `CUSA40651` - version `01.01` - `MC4`
 - **Star Ocean The Second story R** - `CUSA40651` - version `01.01` - `MC4`
+- **Star Ocean The Second Story R** - `CUSA40651` - version `01.01` - `MC4`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.01` - `SHN`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.10` - `JSON`
 - **Star Ocean The Second Story R** - `CUSA40651` - version `01.10` - `MC4`
@@ -4752,8 +4753,8 @@ This catalog lists 5076 unique game/version entries from the JSON, MC4, and SHN 
 - **Two Point Hospital** - `CUSA15884` - version `01.02` - `JSON`
 - **Ultra Age** - `CUSA14637` - version `02.02` - `JSON`
 - **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `JSON`
-- **Umbrella Corps** - `CUSA03109` - version `01.06` - `MC4`
 - **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `MC4`
+- **Umbrella Corps** - `CUSA03109` - version `01.06` - `MC4`
 - **UMBRELLA CORPS** - `CUSA03109` - version `01.06` - `SHN`
 - **Uncharted 4** - `CUSA00917` - version `01.00` - `JSON`
 - **Uncharted 4** - `CUSA00917` - version `01.00` - `MC4`
